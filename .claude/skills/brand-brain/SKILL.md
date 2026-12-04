@@ -9,13 +9,24 @@ Goal: every ad, email and post reads and looks like this brand, first time, with
 user re-explaining it. The brand lives in `brand/` files; this skill says how to fill them
 and how to use them.
 
+## Current brand: STX
+
+STX is a US, CFTC-regulated prediction market across every category (stxapp.io). Source:
+**STX Brand Guidelines v2.0 (Nov 2026), awaiting team and legal sign-off.** Two rules that
+override everything else:
+- **Every public word goes through STX compliance** before it ships. Hand over copy as a
+  draft for review, never as final.
+- **Never** bet / wager / odds / bonus / winnings / guaranteed / crypto / tokens / wallet,
+  and never promise payouts. Sell the read, never the payout.
+
 ## The brand files (open the ones the task needs)
 
 | File | Holds | Open when |
 |---|---|---|
-| `brand/voice-rules.md` | How we sound, words we use / never use, before→after examples | Writing any copy |
-| `brand/customer.md` | One page: who the customer is, their struggles, why they pick us | Deciding angle, message, offer |
-| `brand/visual-identity.md` | Logo, colours, fonts, imagery style | Any visual: ads, pages, images |
+| `brand/voice-rules.md` | The idea, how we sound, words we use / never use, approved facts, before→after | Writing any copy |
+| `brand/customer.md` | Who the customer is, why they pick us (partly TODO) | Deciding angle, message, offer |
+| `brand/visual-identity.md` | Logo rules, colours + contrast, fonts, graphic language, formats | Any visual: ads, pages, images, email, video |
+| `brand/creative-bar.md` | The idea-first bar, swap test, already-rejected looks, delivery | Any STX creative (social, ad, launch) |
 
 **If a file still contains `TODO`, it isn't set up.** Don't invent brand facts to fill the
 gap — that bakes in a fake voice. Run the matching setup workflow below first (or, if the
@@ -65,3 +76,6 @@ Channel sizes: Instagram/Facebook feed 1080×1350 (4:5) · Stories/Reels/TikTok 
 - Do not fill brand files with assumed facts; leave `TODO` and ask or run the setup workflow.
 - Do not ask all customer-interview questions at once; one at a time, wait for the answer.
 - Do not alter the product's logo, label text or shape in generated ad images.
+- Do not redraw or retype the STX logo; use the files in `brand/assets/`. If they're not there, leave a placeholder and say the logo pack is needed.
+- Do not set any text in STX Orange or Ink on Floodlight Navy; both fail contrast.
+- Do not present example prices or markets as live; label them as examples.
