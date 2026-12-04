@@ -36,6 +36,7 @@ says why, so adapt when the content genuinely needs it.
   just shrink.
 - **Motion with purpose:** 150–300ms, ease-out for entrances; animate transform/opacity
   only. Decorative 3D/gradients must not hurt load time or legibility of the headline.
+  For anything beyond a simple hover/transition, load the `motion` skill.
 - **Copy is design:** specific verbs on buttons ("Start free trial", not "Submit"); headline
   says the outcome for the user.
 

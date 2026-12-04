@@ -27,6 +27,7 @@ detail lives in skills and docs that load only when a task needs them.
 | Skill | Use when |
 |---|---|
 | `ux-ui-design` | Designing or building any UI, page, component or visual asset |
+| `motion` | Anything that moves: video edits, motion graphics, Remotion, animated UI |
 | `task-master` | Planning and executing multi-step work end to end |
 | `skill-authoring` | Creating or improving a skill (gotchas, folder layout, constraints) |
 

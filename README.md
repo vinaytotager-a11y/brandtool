@@ -4,6 +4,7 @@ Claude Code workspace set up for professional UI design and disciplined task exe
 
 - `CLAUDE.md` — always-loaded working agreement
 - `.claude/skills/ux-ui-design` — design constraints, examples, brief template
+- `.claude/skills/motion` — timing, easing, stagger, arcs, exits + Remotion helpers
 - `.claude/skills/task-master` — plan → execute → verify workflow
 - `.claude/skills/skill-authoring` — how to build skills that improve over time
 - `docs/design-stack-setup.md` — Stitch, 21st.dev, Nano Banana MCP setup (verified commands)
