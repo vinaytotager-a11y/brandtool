@@ -26,6 +26,7 @@ detail lives in skills and docs that load only when a task needs them.
 
 | Skill | Use when |
 |---|---|
+| `brand-brain` | Any on-brand copy or visuals (ads, emails, posts); setting up the brand's voice, customer and look |
 | `ux-ui-design` | Designing or building any UI, page, component or visual asset |
 | `motion` | Anything that moves: video edits, motion graphics, Remotion, animated UI |
 | `task-master` | Planning and executing multi-step work end to end |

@@ -3,6 +3,7 @@
 Claude Code workspace set up for professional UI design and disciplined task execution.
 
 - `CLAUDE.md` — always-loaded working agreement
+- `.claude/skills/brand-brain` — brand voice, customer profile, visual identity + ad workflows
 - `.claude/skills/ux-ui-design` — design constraints, examples, brief template
 - `.claude/skills/motion` — timing, easing, stagger, arcs, exits + Remotion helpers
 - `.claude/skills/task-master` — plan → execute → verify workflow
