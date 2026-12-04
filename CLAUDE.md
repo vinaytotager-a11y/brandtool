@@ -1,0 +1,36 @@
+# brandtool — Claude working agreement
+
+This file loads automatically in every Claude Code session in this repo. Keep it short;
+detail lives in skills and docs that load only when a task needs them.
+
+## How to work here (task-master defaults)
+
+- Before multi-step work, write a short plan: goal, definition of done, steps, risks.
+  Use the `task-master` skill for anything with more than ~3 steps or a deliverable file.
+- Ask only when a wrong guess is expensive or irreversible. Otherwise pick the most
+  reasonable reading, state it in one line, and proceed.
+- The last step of every task is verification: run the code, open the page, check facts
+  against sources. "It should work" is not done.
+- When Claude makes a mistake that a rule could have prevented, add a specific entry to the
+  relevant skill's **Gotcha Section** in the same session (see `skill-authoring`).
+
+## Design work
+
+- Any UI, layout, landing page, component or visual: load the `ux-ui-design` skill first.
+- Optional external tools (only if installed — check with `claude mcp list`):
+  Google Stitch (UI design generation/reading), 21st.dev (React component library),
+  a Nano Banana MCP (Gemini image generation). Setup: `docs/design-stack-setup.md`.
+  Never assume a tool exists; if missing, build without it and say so.
+
+## Skills in this repo (`.claude/skills/`)
+
+| Skill | Use when |
+|---|---|
+| `ux-ui-design` | Designing or building any UI, page, component or visual asset |
+| `task-master` | Planning and executing multi-step work end to end |
+| `skill-authoring` | Creating or improving a skill (gotchas, folder layout, constraints) |
+
+## Secrets
+
+Never commit API keys. MCP keys go in user-scope config (`claude mcp add ... -s user`) or
+environment variables. `.mcp.json.example` shows the shape with `${VAR}` placeholders.
